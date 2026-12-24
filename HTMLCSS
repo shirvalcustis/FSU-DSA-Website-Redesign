@@ -10,21 +10,21 @@
     <!-- Here I am creating circle clickable image 1 -->
     <div class="row s3-mb-10">
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://campusrec.fsu.edu" data-title="They provide quality recreational programs, services, and facilities that maximize opportunities for life long learning, personal development and leadership through varied recreational endeavors. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20leach.jpg" width="170" height="170" alt="Campus Recreation"></a>
+            <a class="circle-link garnet-link" href="https://campusrec.fsu.edu" data-title="Quality recreational programs, services, and facilities that maximize opportunities for life long learning, personal development and leadership through varied recreational endeavors. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20leach.jpg" width="170" height="170" alt="Campus Recreation"></a>
             <h4>
                 Campus Recreation
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 2 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://career.fsu.edu" data-title="They strive to be the preeminent career center model for designing and delivering comprehensive, innovative, and inclusive career and employment services. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Career%20Center.jpg" width="170" height="170" alt="Career Center"></a>
+            <a class="circle-link gold-link" href="https://career.fsu.edu" data-title="Comprehensive, innovative, and inclusive career and employment services to students, alumni, employers, faculty/staff and other members of the FSU community. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Career%20Center.jpg" width="170" height="170" alt="Career Center"></a>
             <h4>
                 Career Center
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 3-->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://care.fsu.edu" data-title="CARE&apos;s mission is to assist in facilitating the successful retention and graduation of undergraduate students, while working to enhance student diversity. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CARE.jpg" width="170" height="170" alt="CARE"></a>
+            <a class="circle-link garnet-link" href="https://care.fsu.edu" data-title="Preparation, orientation, and academic support programming for students who are among the first in their family to attend college and may face unique challenges because of educational or economic circumstances. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CARE.jpg" width="170" height="170" alt="CARE"></a>
             <h4>
                 Center for Academic Retention and Enhancement
             </h4>
@@ -33,21 +33,21 @@
     <!-- Here I am creating circle clickable image 4 -->
     <div class="row s3-mb-10">
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://cge.fsu.edu" data-title="CGE facilitates international diversity, fosters global understanding and awareness, and enhances internationalization efforts within the FSU community. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Globe.jpg" width="170" height="170" alt="Career Center"></a>
+            <a class="circle-link gold-link" href="https://cge.fsu.edu" data-title="Orientation, immigration advising, and ongoing support to international students and family members with visas, as well as to over 250 international scholars and faculty. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Globe.jpg" width="170" height="170" alt="Career Center"></a>
             <h4>
                 Center for Global Engagement
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 5 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://thecenter.fsu.edu" data-title="They are a student, faculty, and staff source for leadership learning, service opportunities, and social justice education on Florida State&apos;s campus. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImageY03ANl.jpg" width="170" height="170" alt="Center for Leadership and Service"></a>
+            <a class="circle-link garnet-link" href="https://thecenter.fsu.edu" data-title="A student, staff and faculty source for leadership learning, service opportunities, and community engagement. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImageY03ANl.jpg" width="170" height="170" alt="Center for Leadership and Service"></a>
             <h4>
                 Center for Leadership and Service
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 6 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://counseling.fsu.edu" data-title=" CAPS provides mental health counseling services and prevention programming to currently enrolled FSU students free of charge. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CAPS.jpg" width="170" height="170" alt=" Counseling and Psychological Services"></a>
+            <a class="circle-link gold-link" href="https://counseling.fsu.edu" data-title=" Free and confidential in-person or virtual mental health services for currently enrolled students at FSU. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CAPS.jpg" width="170" height="170" alt=" Counseling and Psychological Services"></a>
             <h4>
                 Counseling and Psychological Services
             </h4>
@@ -56,21 +56,21 @@
     <!-- Here I am creating circle clickable image 7 -->
     <div class="row s3-mb-10">
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://dsst.fsu.edu" data-title=" They provide services, resources, and advocacy for all students at Florida State University through creative problem-solving, accessibility, and an emphasis on personal accountability. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Transitions.jpg" width="170" height="170" alt=" Department of Student Support &amp; Transitions"></a>
+            <a class="circle-link garnet-link" href="https://dsst.fsu.edu" data-title=" A primary campus network of essential services to ensure that every student receives support during times of crisis, hardship, or transition. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Transitions.jpg" width="170" height="170" alt=" Department of Student Support &amp; Transitions"></a>
             <h4>
                 Department of Student Support &amp; Transitions
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 8 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://fsl.fsu.edu" data-title=" They offer students the opportunity to participate in a 100+ year campus tradition while fostering individual and community development through leadership, scholarship, brotherhood/sisterhood, and service. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20FSL.jpg" width="170" height="170" alt=" Fraternity &amp; Sorority Life"></a>
+            <a class="circle-link gold-link" href="https://fsl.fsu.edu" data-title="Fosters individual and community development focused on the values of leadership, scholarship, brotherhood/sisterhood, and service. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20FSL.jpg" width="170" height="170" alt=" Fraternity &amp; Sorority Life"></a>
             <h4>
                 Fraternity &amp; Sorority Life
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 9 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://nsfp.fsu.edu" data-title="  They exist to aid in the transition of our new students and their family members to Florida State University. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImagedHRwsh.jpg" width="170" height="170" alt="  New Student &amp; Family Programs"></a>
+            <a class="circle-link garnet-link" href="https://nsfp.fsu.edu" data-title="First year programs, campus traditions, and leadership development opportunities to support students and families throughout their FSU experience. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImagedHRwsh.jpg" width="170" height="170" alt="  New Student &amp; Family Programs"></a>
             <h4>
                 New Student &amp; Family Programs
             </h4>
@@ -79,21 +79,21 @@
     <!-- Here I am creating circle clickable image 10 -->
     <div class="row s3-mb-10">
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://sccs.fsu.edu" data-title=" They are responsible for upholding community behavior standards and educating FSU students how to responsibly engage with the FSU community. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Conduct.jpg" width="170" height="170" alt=" Student Conduct &amp; Community Standards"></a>
+            <a class="circle-link gold-link" href="https://sccs.fsu.edu" data-title="Promotes responsible decision-making that fosters student-centered learning and accountability in alignment with community values and expectations. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Conduct.jpg" width="170" height="170" alt=" Student Conduct &amp; Community Standards"></a>
             <h4>
                 Student Conduct &amp; Community Standards
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 11 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://engagement.fsu.edu" data-title=" Through collaboration, they promote student advocacy and organizational growth at FSU while creating campus programs that connect students to the University, foster belonging, and inspire global impact. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Engagement.jpg" width="170" height="170" alt="  Student Engagement"></a>
+            <a class="circle-link garnet-link" href="https://engagement.fsu.edu" data-title="Student advocacy, collaboration and organizational growth through campus programs that connect students to the University, foster belonging, and inspire global impact. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Engagement.jpg" width="170" height="170" alt="  Student Engagement"></a>
             <h4>
                 Student Engagement
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 12 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://soi.fsu.edu" data-title=" They advise popular student organizations and host traditional events such as Involvement Fairs, Garnet &amp; Gold Tailgates, Leadership Awards Night, and Market Wednesday. &gt; "><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Market.webp" width="170" height="170" alt="  Student Organizations and Involvement "></a>
+            <a class="circle-link gold-link" href="https://soi.fsu.edu" data-title="Advises student organizations and hosts traditional student events like Involvement Fairs, Homecoming and Market Wednesday. &gt; "><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Market.webp" width="170" height="170" alt="  Student Organizations and Involvement "></a>
             <h4>
                 Student Organizations and Involvement
             </h4>
@@ -102,14 +102,14 @@
     <!-- Here I am creating circle clickable image 13 -->
     <div class="row s3-mb-10">
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link garnet-link" href="https://sai.fsu.edu&quot;" data-title=" They work to serve the needs of students by offering a chance to connect with others. In doing so, students learn more about themselves and intersecting diversities, which builds networks for success after graduation. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20BSU.webp" width="170" height="170" alt="  Student Agencies and Institutes "></a>
+            <a class="circle-link garnet-link" href="https://sai.fsu.edu&quot;" data-title="Advises the seven identity-based Agencies, four Class Councils, and Institutes; supports students in agency leader positions. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20BSU.webp" width="170" height="170" alt="  Student Agencies and Institutes "></a>
             <h4>
                 Student Agencies and Institutes
             </h4>
         </div>
         <!-- Here I am creating circle clickable image 14 -->
         <div class="col-lg-4 col-md-4 text-center">
-            <a class="circle-link gold-link" href="https://sga.fsu.edu" data-title=" They are the student&apos;s voice at Florida State University. SGA has all three branches of the government - executive, legislative, and judicial. The executive cabinet is elected in the spring semester. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20GOV.jpg" width="170" height="170" alt=" Student Government Association"></a>
+            <a class="circle-link gold-link" href="https://sga.fsu.edu" data-title="An Executive, Legislative, and Judicial Branch, as well as an Elections Office, a Congress of Graduate Students, and a variety of opportunities for student engagement and support. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20GOV.jpg" width="170" height="170" alt=" Student Government Association"></a>
             <h4>
                 Student Government Association
             </h4>
@@ -117,7 +117,7 @@
         <!-- Here I am creating circle clickable image 15 -->
         <div class="row s3-mb-10">
             <div class="col-lg-4 col-md-4 text-center">
-                <a class="circle-link garnet-link" href="https://union.fsu.edu" data-title=" This is a student-centered organization through volunteers, boards, committees and student employment. It also offers various experiences for student growth. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSu%20Union.jpg" width="170" height="170" alt="  Student Union"></a>
+                <a class="circle-link garnet-link" href="https://union.fsu.edu" data-title="The community center of the university, serving students, faculty, staff, alumni and guests, offering a variety of programs, activities, services and facilities. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSu%20Union.jpg" width="170" height="170" alt="  Student Union"></a>
                 <h4>
                     Student Union
                 </h4>
@@ -126,26 +126,157 @@
         <!-- Here I am creating circle clickable image 16 -->
         <div class="row s3-mb-10">
             <div class="col-lg-4 col-md-4 text-center">
-                <a class="circle-link gold-link" href="https://uhs.fsu.edu" data-title="UHS is Florida State University&apos;s fully accredited primary care facility, provides a full range of medical services and outreach programs. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImageWR2B7i.jpg" width="170" height="170" alt="  University Health Services"></a>
+                <a class="circle-link gold-link" href="https://uhs.fsu.edu" data-title="FSU&apos;s fully accredited primary care facility, providing a full range of medical services and outreach programs. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/tempImageWR2B7i.jpg" width="170" height="170" alt="  University Health Services"></a>
                 <h4>
                     University Health Services
                 </h4>
             </div>
             <!-- Here I am creating circle clickable image 17 -->
             <div class="col-lg-4 col-md-4 text-center">
-                <a class="circle-link garnet-link" href="https://chaw.fsu.edu" data-title="CHAW encourages healthy lifestyle decisions for students to promote academic success and life-long wellness. They also make wellness services and Health Promotion programs available to all FSU students. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CHAW.avif" width="170" height="170" alt="  Center for Health Advocacy &amp; Wellness"></a>
+                <a class="circle-link garnet-link" href="https://chaw.fsu.edu" data-title="Health promotion programs, events, and initiatives as part of a comprehensive health and wellness prevention program. &gt;"><img class="img-circle garnetCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20CHAW.avif" width="170" height="170" alt="  Center for Health Advocacy &amp; Wellness"></a>
                 <h4>
                     Center for Health Advocacy &amp; Wellness
                 </h4>
             </div>
             <!-- Here I am creating circle clickable image 18 -->
             <div class="col-lg-4 col-md-4 text-center">
-                <a class="circle-link gold-link" href="https://housing.fsu.edu" data-title=" They provide on-campus accommodations for 7,200 undergraduate and graduate students in eighteen residence halls. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Housing_0.jpg" width="170" height="170" alt="  University Housing"></a>
+                <a class="circle-link gold-link" href="https://housing.fsu.edu" data-title=" They provide on-campus accommodations for undergraduate and graduate students in eighteen residence halls. &gt;"><img class="img-circle goldCircle" src="https://live-fsu-dsasandbox.pantheonsite.io/sites/default/files/images/Shirval%20images/FSU%20Housing_0.jpg" width="170" height="170" alt="  University Housing"></a>
                 <h4>
                     University Housing
                 </h4>
             </div>
         </div>
-        <!-- Here is the css of the images --><style type="text/css">                                                                                                                                                                                                                                                                                                                                                                                                             </style>
+       <!-- Here is the css of the images -->
+<style type="text/css">
+/* Make each image link the hover area */
+.circle-link {
+    position: relative;
+    display: inline-block;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+/* Expand on hover */
+.circle-link:hover,
+.circle-link:focus-visible {
+    transform: scale(1.8);
+    z-index: 10; /* sits above neighboring circles */
+}
+
+/* The actual circle image */
+.circle-link img {
+    width: 170px !important;
+    height: 170px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    box-sizing: border-box;
+    margin: 0 !important;
+}
+
+/* Garnet border */
+.garnetCircle {
+    border: 3px solid #782f40;
+}
+
+/* Gold border */
+.goldCircle {
+    border: 3px solid #ceb888;
+}
+
+/* Color wash */
+.circle-link::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Garnet wash */
+.garnet-link::before {
+    background: rgba(120, 47, 64, 0.85);
+}
+
+/* Gold wash */
+.gold-link::before {
+    background: rgba(206, 184, 136, 0.9);
+}
+
+/* Department name */
+.circle-link::after {
+    content: attr(data-title);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.2;
+    font-size: 10px;
+    font-weight: normal;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 3;
+    pointer-events: none;
+}
+
+/* Make gold text garnet/dark */
+.gold-link::after {
+    color: #000;
+}
+
+/* Hover effect */
+.circle-link:hover::before,
+.circle-link:hover::after {
+    opacity: 1;
+}
+
+/* Keyboard accessibility */
+.circle-link:focus-visible::before,
+.circle-link:focus-visible::after {
+    opacity: 1;
+}
+
+/* Keep title underneath */
+.col-lg-4.col-md-4.text-center h4 {
+    text-align: center;
+}
+
+/* Pull-left styling */
+.pull-left {
+    margin-right: 20px !important;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+/* Mobile */
+@media screen and (max-width: 500px) {
+    .pull-left {
+        float: none !important;
+        margin-top: 28px;
+        margin-bottom: 5px;
+    }
+
+    .mobileCenter {
+        text-align: center;
+    }
+}
+</style>
     </div>
 </div>
