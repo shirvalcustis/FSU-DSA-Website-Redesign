@@ -1,45 +1,39 @@
 # FSU Division of Student Affairs Website Redesign
 
 ## Project Overview
-This project focused on evaluating and improving the user experience and visual design of the Florida State University Division of Student Affairs (DSA) homepage. The goal was to identify areas of the original homepage that could be improved and develop a redesigned concept with a more engaging, organized, and interactive layout.
 
-The project involved researching the existing website, creating a visual mockup, and implementing selected design improvements within a Drupal sandbox environment.
+This project involved evaluating and redesigning the Florida State University Division of Student Affairs (DSA) homepage to improve its visual presentation, organization, and user experience.
+
+The project included reviewing the existing website, developing a redesigned homepage concept, and implementing selected design improvements within a Drupal sandbox environment.
 
 ## Project Objectives
-- Evaluate the original DSA homepage and identify areas for improvement.
-- Develop design concepts to improve the website's visual presentation and user experience.
-- Create interactive elements that make website navigation more engaging.
-- Implement selected design changes using HTML and CSS within Drupal.
 
-## Research and Website Evaluation
-The first phase involved reviewing the existing DSA homepage to identify design inconsistencies, areas that could be better organized, and opportunities to improve the overall user experience. This research helped guide the redesign and determine which elements would be most beneficial to update.
-
-## Design and Prototyping
-After completing the initial research, I created a redesigned website mockup using Canva. The mockup served as a visual representation of the proposed design and helped establish the layout, appearance, and interactive elements before implementation.
-
-## Development and Implementation
-Following the design phase, I moved into the Drupal sandbox environment to implement selected improvements to the existing website
-Using HTML and CSS, I developed an interactive image-circle layout featuring:
-- Circular images that expand when users hover over them.
-- Text overlays that appear when hovering over each image.
-- Clickable titles that link to specific sections of the website.
-- Hover effects that create a more interactive browsing experience.
-
-These features were designed to improve visual engagement while providing users with additional navigation options.
+- Evaluate the existing website's design and user experience.
+- Develop a visual redesign concept.
+- Improve website organization and visual engagement.
+- Implement interactive elements using HTML and CSS.
 
 ## Technologies and Tools
-- **HTML:** Used to structure the interactive website elements.
-- **CSS:** Used to style the image circles, create hover effects, and control the layout and visual presentation.
-- **Drupal:** Used to access and modify the website within a sandbox development environment.
-- **Canva:** Used to create the initial website redesign mockup.
 
-## Key Features
-- Interactive circular image elements.
-- Expandable images with hover effects.
-- Text overlays displayed on hover.
-- Clickable titles linking to other areas of the DSA website.
-- Improved visual organization and user interaction.
+- HTML
+- CSS
+- Drupal
+- Canva
 
-## What I Learned
-Through this project, I gained experience evaluating an existing website, translating design concepts into functional website elements, and working within a content management system. I also strengthened my understanding of HTML and CSS, particularly when creating interactive layouts and hover effects. The project provided an opportunity to experience the process of taking a website redesign from initial research and prototyping to implementation.
+## Project Process and Results
 
+The project followed three main phases:
+
+1. **Research and Evaluation:** Reviewed the original website and identified opportunities for improvement.
+2. **Design and Prototyping:** Developed a redesigned homepage mockup using Canva.
+3. **Development and Implementation:** Used HTML and CSS within Drupal to implement selected design improvements, including interactive image elements and hover effects.
+
+## Project Documentation
+
+For a closer look at the original website, research, design mockup, implementation, and design decisions, visit the detailed project documentation below.
+
+[**View Redesign Project and Design Process →**](https://github.com/shirvalcustis/FSU-DSA-Website-Redesign/tree/6029e1f7e142c5fd41aa2973343c8a0e709c039c/Redesign%20Project)
+
+## Key Takeaways
+
+This project provided hands-on experience with website evaluation, visual prototyping, front-end development, and content management systems. It strengthened my ability to translate design concepts into functional website elements while considering user experience and visual organization.
