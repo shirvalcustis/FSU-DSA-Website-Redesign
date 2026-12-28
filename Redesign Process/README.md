@@ -12,15 +12,23 @@ The project followed a website redesign process that included evaluating the ori
 
 Before beginning the redesign, I evaluated the existing FSU Division of Student Affairs homepage to identify areas where the layout, visual presentation, and navigation could be improved.
 
-### Original Homepage
+### Original Homepage Images
 
-![Original FSU DSA Homepage](Before/original-homepage.png)
+![Original img4](Before/img4.pdf)
 
-### Additional Screenshots
+![Original img5](Before/original-navigation.png)
 
-![Original Website Navigation](Before/original-navigation.png)
+![Original img6](Before/original-sections.png)
 
-![Original Website Sections](Before/original-sections.png)
+![Original img7](Before/original-sections.png)
+
+### Department Section Images
+
+![Original img1](Before/original-sections.png)
+
+![Original img2](Before/original-sections.png)
+
+![Original img3](Before/original-sections.png)
 
 ---
 
