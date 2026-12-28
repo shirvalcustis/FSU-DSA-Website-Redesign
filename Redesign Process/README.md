@@ -16,19 +16,19 @@ Before beginning the redesign, I evaluated the existing FSU Division of Student 
 
 ![Original img4](Before_imgs/img4.png)
 
-![Original img5](../Before_imgs/img5.png)
+![Original img5](Before_imgs/img5.png)
 
-![Original img6](../Before_imgs/img6.png)
+![Original img6](Before_imgs/img6.png)
 
-![Original img7](../Before_imgs/img7.png)
+![Original img7](Before_imgs/img7.png)
 
 ### Department Section Images
 
-![Redesign img1](../After_imgs/after_img1.pdf)
+![Redesign img1](After_imgs/after_img1.png)
 
-![Redesign img2](../After_imgs/after_img2.pdf)
+![Redesign img2](After_imgs/after_img2.png)
 
-![Redesign img3](../After_imgs/after_img3.pdf)
+![Redesign img3](After_imgs/after_img3.png)
 
 ---
 
