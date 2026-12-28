@@ -8,7 +8,7 @@ The project followed a website redesign process that included evaluating the ori
 
 ---
 
-# 1. Original Website
+## 1. Original Website
 
 Before beginning the redesign, I evaluated the existing FSU Division of Student Affairs homepage to identify areas where the layout, visual presentation, and navigation could be improved.
 
@@ -32,7 +32,7 @@ Before beginning the redesign, I evaluated the existing FSU Division of Student 
 
 ---
 
-# 2. Website Research and Evaluation
+## 2. Website Research and Evaluation
 
 I conducted an initial review of the existing website to identify design inconsistencies, usability concerns, and opportunities for improvement.
 
@@ -44,7 +44,7 @@ This research helped establish the direction of the redesign and informed the de
 
 ---
 
-# 3. Design Concept and Mockup
+## 3. Design Concept and Mockup
 
 After evaluating the original website, I developed a redesigned homepage concept using Canva.
 
@@ -56,15 +56,15 @@ The mockup helped visualize the proposed layout, color scheme, imagery, and inte
 
 ---
 
-# 4. Redesigned Website
+## 4. Redesigned Website
 
 Following the research and design phases, I moved into a Drupal sandbox environment to implement selected improvements using HTML and CSS.
 
 Below are screenshots of the redesigned elements and their implementation.
 
-## Feature 1: [Insert Feature Name]
+## Feature 1: [Created Image Circles]
 
-![Redesigned Homepage](After/redesigned-homepage.png)
+![Interactive Image Circles](After_imgs/after_img1.png)
 
 **What I Changed:**
 
@@ -74,9 +74,9 @@ Below are screenshots of the redesigned elements and their implementation.
 
 [Explain the design or user experience problem you wanted to address and how your solution improves the experience.]
 
-## Feature 2: Interactive Image Circles
+## Feature 2: Hovering Effects and Text Overlays
 
-![Interactive Image Circles](After/interactive-image-circles.png)
+![Hovering Image Circles](After_imgs/after_img2.png)
 
 **What I Changed:**
 
@@ -86,9 +86,9 @@ I implemented a circular image layout featuring expandable images, hover effects
 
 [Explain why you chose this layout and how it improves visual organization, navigation, or user engagement.]
 
-## Feature 3: Hover Effects and Text Overlays
+## Feature 3: Design Principles
 
-![Image Hover Effects](After/hover-effect.png)
+![Design Principles](After_imgs/after_img3.png)
 
 **What I Changed:**
 
@@ -100,7 +100,7 @@ I implemented a circular image layout featuring expandable images, hover effects
 
 ---
 
-# 5. Technologies and Tools
+## 5. Technologies and Tools
 
 - **HTML:** Structured the redesigned website elements.
 - **CSS:** Developed the layouts, styling, transitions, and hover effects.
@@ -109,7 +109,7 @@ I implemented a circular image layout featuring expandable images, hover effects
 
 ---
 
-# 6. Project Takeaways
+## 6. Project Takeaways
 
 This project allowed me to experience the process of taking a website redesign from initial research and evaluation to visual prototyping and development.
 
