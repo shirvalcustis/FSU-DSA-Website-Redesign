@@ -24,11 +24,11 @@ Before beginning the redesign, I evaluated the existing FSU Division of Student 
 
 ### Department Section Images
 
-![Original img1](/Users/shirvalcustis/FSU-DSA-Website-Redesign/Before_imgs/img1.png)
+![Original img1](/Users/shirvalcustis/FSU-DSA-Website-Redesign/After_imgs/after img1.pdf)
 
-![Original img2](Before/img2.png)
+![Original img2](/Users/shirvalcustis/FSU-DSA-Website-Redesign/After_imgs/after img2.pdf)
 
-![Original img3](Before/img3.png)
+![Original img3](/Users/shirvalcustis/FSU-DSA-Website-Redesign/After_imgs/after img3.pdf)
 
 ---
 
