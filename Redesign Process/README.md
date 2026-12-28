@@ -24,11 +24,11 @@ Before beginning the redesign, I evaluated the existing FSU Division of Student 
 
 ### Department Section Images
 
-![Redesign img1](After_imgs/after_img1.png)
+![Original img1](Before_imgs/img1.png)
 
-![Redesign img2](After_imgs/after_img2.png)
+![Original img2](Before_imgs/img2.png)
 
-![Redesign img3](After_imgs/after_img3.png)
+![Original img3](Before_imgs/img3.png)
 
 ---
 
