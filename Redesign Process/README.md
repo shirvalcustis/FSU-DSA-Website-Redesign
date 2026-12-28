@@ -40,7 +40,7 @@ This research helped establish the direction of the redesign and informed the de
 
 **View Original Website Research:**
 
-[View Website Research (PDF)](Research/website-research.pdf)
+[View Website Research (PDF)](Resdesign%20Process/DSA_Website_Redesign_Proposal.pdf)
 
 ---
 
@@ -52,7 +52,7 @@ The mockup helped visualize the proposed layout, color scheme, imagery, and inte
 
 **View Website Redesign Mockup:**
 
-[View Canva Redesign Mockup (PDF)](Mockup/canva-redesign-mockup.pdf)
+[View Canva Redesign Mockup (PDF)](Resdesign%20Process/DSA_Website_Mockup.pdf)
 
 ---
 
@@ -74,7 +74,7 @@ Below are screenshots of the redesigned elements and their implementation.
 
 [Explain the design or user experience problem you wanted to address and how your solution improves the experience.]
 
-## Feature 2: Hovering Effects and Text Overlays
+## Feature 2: Hovering Effect and Text Overlays
 
 ![Hovering Image Circles](After_imgs/after_img2.png)
 
