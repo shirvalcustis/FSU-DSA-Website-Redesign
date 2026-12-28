@@ -14,7 +14,7 @@ Before beginning the redesign, I evaluated the existing FSU Division of Student 
 
 ### Original Homepage Images
 
-![Original img4](../Before_imgs/img4.png)
+![Original img4](Before_imgs/img4.png)
 
 ![Original img5](../Before_imgs/img5.png)
 
