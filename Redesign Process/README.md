@@ -40,7 +40,7 @@ This research helped establish the direction of the redesign and informed the de
 
 **View Original Website Research:**
 
-[View Website Research (PDF)](DSA_Website_Redesign_Proposal.pdf)
+[DSA Website Redesign Proposal (PDF)](DSA_Website_Redesign_Proposal.pdf)
 
 ---
 
@@ -52,7 +52,7 @@ The mockup helped visualize the proposed layout, color scheme, imagery, and inte
 
 **View Website Redesign Mockup:**
 
-[View Canva Redesign Mockup (PDF)](DSA_Website_Mockup.pdf)
+[Canva Redesign Mockup (PDF)](DSA_Website_Mockup.pdf)
 
 ---
 
