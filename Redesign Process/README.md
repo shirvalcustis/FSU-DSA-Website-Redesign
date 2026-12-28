@@ -62,7 +62,7 @@ Following the research and design phases, I moved into a Drupal sandbox environm
 
 Below are screenshots of the redesigned elements and their implementation.
 
-## Feature 1: [Created Image Circles]
+### Feature 1: Created Image Circles
 
 ![Interactive Image Circles](After_imgs/after_img1.png)
 
@@ -74,7 +74,7 @@ Below are screenshots of the redesigned elements and their implementation.
 
 [Explain the design or user experience problem you wanted to address and how your solution improves the experience.]
 
-## Feature 2: Hovering Effect and Text Overlays
+### Feature 2: Hovering Effect and Text Overlays
 
 ![Hovering Image Circles](After_imgs/after_img2.png)
 
@@ -86,7 +86,7 @@ I implemented a circular image layout featuring expandable images, hover effects
 
 [Explain why you chose this layout and how it improves visual organization, navigation, or user engagement.]
 
-## Feature 3: Design Principles
+### Feature 3: Design Principles
 
 ![Design Principles](After_imgs/after_img3.png)
 
