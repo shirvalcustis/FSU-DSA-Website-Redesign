@@ -32,7 +32,7 @@ The project followed three main phases:
 
 For a closer look at the original website, research, design mockup, implementation, and design decisions, visit the detailed project documentation below.
 
-[**View Redesign Project and Design Process →**](/Users/shirvalcustis/FSU-DSA-Website-Redesign/Redesign Process/README.md)
+[**View Redesign Project and Design Process →**](Redesign%20Process/README.md)
 
 ## Key Takeaways
 
